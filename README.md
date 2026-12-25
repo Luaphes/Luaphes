@@ -8,25 +8,35 @@
 
 <br>
 
-<sub>SELECTED BUILDS · TURN IDEAS INTO REAL THINGS</sub>
+<sub>SELECTED BUILDS</sub>
 
-<br><br>
+`01·VISION` **[camera-presence-lab](https://github.com/Luaphes/camera-presence-lab)**\
+*Is my cat still on the sofa?*\
+9:15，猫咪百万在沙发上。11:40，只剩空镜。用五组模拟记录，看 AI 何时该说「不知道」。
 
-| `01 / ATTENTION` | `02 / DISCOVERY` | `03 / UNDERSTANDING` |
-| --- | --- | --- |
-| **[dsh-web-attention-badge](https://github.com/Luaphes/dsh-web-attention-badge)** | **[dsh-plugins-market](https://github.com/Luaphes/dsh-plugins-market)** | **[Code-To-Chinese](https://github.com/Luaphes/Code-To-Chinese)** |
-| *Stop watching your agent work.* | *Finding useful plugins shouldn't be hard.* | *Code doesn't have to speak like code.* |
-| 让长任务在真正需要你时再来打扰你。 | 过滤噪音、验证兼容性，把“能发现”变成“敢安装”。 | 把代码翻译成中文大白话，让非工程师也能真正看懂它。 |
+`02·MEMORY` **[agent-memory-vault](https://github.com/Luaphes/agent-memory-vault)**\
+*Why did we make that decision?*\
+昨天的 AI 助手记下为什么选 restic 做备份。今天换个助手，也能查到理由和原始记录。
 
-<br>
+`03·PLUGINS` **[dsh-plugins-market](https://github.com/Luaphes/dsh-plugins-market)**\
+*What happens when I click Install?*\
+在 DeepSeek Harness 里找插件，先看兼容性提示和安装命令，再决定要不要装。
 
 ---
 
 <p align="center">
-  <sub>MORE EXPERIMENTS</sub><br><br>
-  <a href="https://github.com/Luaphes/paiwawa">paiwawa</a> ·
-  <a href="https://github.com/Luaphes/codex-profile-runtime">codex-profile-runtime</a> ·
-  <a href="https://github.com/Luaphes/awesome-deepseek-harness">awesome-deepseek-harness</a>
+  <a href="https://github.com/Luaphes/dsh-web-attention-badge">dsh-web-attention-badge</a><br>
+  <sub>等我回答，还是做完了？看一眼标签页就知道。</sub>
+</p>
+
+<p align="center">
+  <sub>OPEN SOURCE CONTRIBUTIONS</sub><br><br>
+  <strong>pet-cursor</strong><br>
+  <a href="https://github.com/tinkqw/pet-cursor/pull/1">Cursor scaling</a> · <a href="https://github.com/tinkqw/pet-cursor/pull/4">Cell &amp; move cursors</a>
+</p>
+<p align="center">
+  <strong>Code-To-Chinese</strong><br>
+  <a href="https://github.com/irischen2026/Code-To-Chinese/pull/5">macOS selection</a> · <a href="https://github.com/irischen2026/Code-To-Chinese/pull/6">Custom providers</a>
 </p>
 
 <p align="center"><sub>STAY CURIOUS. KEEP BUILDING. 🐾</sub></p>
