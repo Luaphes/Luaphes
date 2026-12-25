@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.png">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.png">
+    <source media="(prefers-color-scheme: dark)" type="image/webp" srcset="https://cdn.jsdelivr.net/gh/Luaphes/Luaphes@847e00bd7e26e6e03fc63cfdd1a63eb8873ec5bc/assets/hero-dark-1200.webp">
+    <source media="(prefers-color-scheme: light)" type="image/webp" srcset="https://cdn.jsdelivr.net/gh/Luaphes/Luaphes@847e00bd7e26e6e03fc63cfdd1a63eb8873ec5bc/assets/hero-light-1200.webp">
     <img src="./assets/hero-light.png" width="100%" alt="LUAPHES — Product Manager × AI Builder">
   </picture>
 </p>
